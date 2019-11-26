@@ -10,4 +10,4 @@ The heart of this mod is in the three classes, `AbstractDebugContainer`, `Abstra
 
 5. Copy [AbstractDebugContainerScreen](https://github.com/whizzball1/DebugGUI/blob/master/src/main/java/whizzball1/debuggui/inventory/AbstractDebugContainerScreen.java) into your code, changing the ResourceLocation reference to have your mod ID (so you can change the import of my mod class) and change all the other imports.
 
-You're ready to start working with the mod!
+You're ready to start working with the mod! Go to "Getting the tile ready" to continue.
