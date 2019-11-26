@@ -5,4 +5,4 @@ DebugGUI is a library that modders can extend to produce functional, temporary G
 
 It is full of useful functions to make production easy and fast, so that very little actually depends on your work.
 
-Right now, this cannot be downloaded from Maven as a dependency for your dev workspaces. (This is because I have no idea how to do this, and my current methods are super not working, so if you think you can help or if you have a great method to easily publish to mavens, please let me know! I would greatly appreciate it.) For now, you have to copy about four classes into your code, so I'll explain how to do that in the "Getting Started" page.
+Right now, this cannot be downloaded from Maven as a dependency for your dev workspaces. (This is because I have no idea how to do this, and my current methods are super not working, so if you think you can help or if you have a great method to easily publish to mavens, please let me know! I would greatly appreciate it.) For now, you have to copy about five classes into your code, so I'll explain how to do that in the "Getting Started" page.
