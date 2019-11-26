@@ -3,3 +3,5 @@ A tile entity which is capable of housing an `AbstractDebugContainer` needs to i
 Observe that, for safety, we check if the tile entity actually has that number of slots in its `ItemHandler`. (Modify this accordingly if you have more than one ItemHandler, of course.)
 
 Prepare to implement the method `createMenu` (also in `TestTile`) so that once you have your container, you can open it.
+
+Move to "Setting Up the Container".
